@@ -22,6 +22,12 @@ class Player:
         pass
 
 
+class RockPlayer(Player):
+    """A player that always plays 'rock'."""
+    def move(self):
+        return 'rock'
+
+
 class RandomPlayer(Player):
     def move(self):
         return random.choice(moves)
